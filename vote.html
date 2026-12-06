@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+ <!DOCTYPE html>
 <html lang="fr">
 <head>
   <link rel="icon" type="image/jpg" href="./assets/favfr.jpg" />
@@ -39,11 +39,20 @@
       <p class="demo-note">• Votre vote est réel et ne peut pas être modifié. Vous ne pouvez voter qu'une seule fois.</p>
 
       <form id="vote-form" class="vote-grid" aria-label="Réformes proposées">
-        <label class="vote-card" for="reform-numerique">
-          <input type="radio" id="reform-numerique" name="candidat" value="numerique" />
+        <label class="vote-card" for="reform-courrier">
+          <input type="radio" id="reform-courrier" name="candidat" value="courrier" />
           <div class="card-body">
-            <h3 class="card-title">Vote numérique</h3>
-            <p class="card-desc">Réforme proposée n°1. <a href="#" class="detail-link" data-modal="modal-numerique" aria-label="Voir les détails du vote numérique">Détails</a></p>
+            <h3 class="card-title">Vote par courrier</h3>
+            <p class="card-desc">Réforme proposée n°1. <a href="#" class="detail-link" data-modal="modal-courrier" aria-label="Voir les détails du vote par courrier">Détails</a></p>
+            <span class="select-btn">Sélectionner</span>
+          </div>
+        </label>
+        
+        <label class="vote-card" for="reform-blanc-significatif">
+          <input type="radio" id="reform-blanc-significatif" name="candidat" value="blanc_significatif" />
+          <div class="card-body">
+            <h3 class="card-title">Rendre le vote blanc significatif</h3>
+            <p class="card-desc">Réforme proposée n°2. <a href="#" class="detail-link" data-modal="modal-blanc-significatif" aria-label="Voir les détails sur rendre le vote blanc significatif">Détails</a></p>
             <span class="select-btn">Sélectionner</span>
           </div>
         </label>
@@ -52,25 +61,16 @@
           <input type="radio" id="reform-preference" name="candidat" value="preference" />
           <div class="card-body">
             <h3 class="card-title">Vote par préférence</h3>
-            <p class="card-desc">Réforme proposée n°2. <a href="#" class="detail-link" data-modal="modal-preference" aria-label="Voir les détails du vote par préférence">Détails</a></p>
+            <p class="card-desc">Réforme proposée n°3. <a href="#" class="detail-link" data-modal="modal-preference" aria-label="Voir les détails du vote par préférence">Détails</a></p>
             <span class="select-btn">Sélectionner</span>
           </div>
         </label>
 
-        <label class="vote-card" for="reform-courrier">
-          <input type="radio" id="reform-courrier" name="candidat" value="courrier" />
+        <label class="vote-card" for="reform-numerique">
+          <input type="radio" id="reform-numerique" name="candidat" value="numerique" />
           <div class="card-body">
-            <h3 class="card-title">Vote par courrier</h3>
-            <p class="card-desc">Réforme proposée n°3. <a href="#" class="detail-link" data-modal="modal-courrier" aria-label="Voir les détails du vote par courrier">Détails</a></p>
-            <span class="select-btn">Sélectionner</span>
-          </div>
-        </label>
-
-        <label class="vote-card" for="reform-blanc-significatif">
-          <input type="radio" id="reform-blanc-significatif" name="candidat" value="blanc_significatif" />
-          <div class="card-body">
-            <h3 class="card-title">Rendre le vote blanc significatif</h3>
-            <p class="card-desc">Réforme proposée n°4. <a href="#" class="detail-link" data-modal="modal-blanc-significatif" aria-label="Voir les détails sur rendre le vote blanc significatif">Détails</a></p>
+            <h3 class="card-title">Vote numérique</h3>
+            <p class="card-desc">Réforme proposée n°4. <a href="#" class="detail-link" data-modal="modal-numerique" aria-label="Voir les détails du vote numérique">Détails</a></p>
             <span class="select-btn">Sélectionner</span>
           </div>
         </label>
@@ -98,7 +98,8 @@
           </header>
           <div class="modal-body">
             <p class="modal-subtitle">Détail de la réforme</p>
-            <p>Détail de la réforme à compléter.</p>
+            <p>Introduire la possibilité de voter par Internet, via une plateforme sécurisée ou une application dédiée, en complément ou en remplacement partiel du vote traditionnel. Cette solution faciliterait la participation, notamment pour les citoyens résidant à l'étranger, tout en réduisant certaines contraintes logistiques et les coûts d'organisation. 
+              Le vote numérique pourrait également offrir davantage de flexibilité, en permettant notamment de modifier son choix jusqu'à la clôture du scrutin. Sa mise en place nécessite toutefois des garanties particulièrement strictes concernant la cybersécurité, le secret du vote, la vérification des résultats et l'accessibilité pour tous les citoyens.</p>
           </div>
         </div>
       </div>
@@ -111,7 +112,8 @@
           </header>
           <div class="modal-body">
             <p class="modal-subtitle">Détail de la réforme</p>
-            <p>Détail de la réforme à compléter.</p>
+            <p>Permettre aux électeurs de classer les candidats par ordre de préférence plutôt que de choisir un seul candidat. Si aucun candidat n'obtient la majorité absolue des premiers choix, le candidat ayant obtenu le moins de voix est éliminé et ses votes sont redistribués selon les préférences suivantes.
+                Ce système limite le vote stratégique et permet de soutenir un candidat minoritaire sans craindre de perdre sa voix. Il favorise ainsi une représentation plus diversifiée et une meilleure prise en compte des préférences des électeurs.</p>
           </div>
         </div>
       </div>
@@ -124,7 +126,10 @@
           </header>
           <div class="modal-body">
             <p class="modal-subtitle">Détail de la réforme</p>
-            <p>Détail de la réforme à compléter.</p>
+            <p>Permettre à chaque citoyen de voter depuis son domicile en recevant automatiquement son matériel électoral par courrier. 
+              Cette solution réduit les contraintes de déplacement et facilite l'accès au scrutin, notamment pour les personnes éloignées des bureaux de vote ou indisponibles le jour de l'élection.
+              Toutefois, cette mesure améliore surtout le confort des électeurs déjà mobilisés et ne garantit pas une hausse de la participation.
+               Elle implique également des délais d'acheminement à anticiper et des dispositifs de sécurité pour prévenir les pertes, retards et éventuelles fraudes.</p>
           </div>
         </div>
       </div>
@@ -137,7 +142,8 @@
           </header>
           <div class="modal-body">
             <p class="modal-subtitle">Détail de la réforme</p>
-            <p>Détail de la réforme à compléter.</p>
+            <p>Donner au vote blanc une véritable influence sur le résultat des élections, au lieu de le comptabiliser uniquement à titre statistique. Si le vote blanc atteint une majorité définie, l'élection pourrait être annulée et organisée à nouveau, obligeant les candidats à proposer des programmes davantage en accord avec les attentes des citoyens. 
+              Cette réforme permettrait aux électeurs de manifester officiellement leur désaccord avec l'ensemble des candidats. Elle présente néanmoins un risque de blocage institutionnel, notamment si les élections doivent être répétées plusieurs fois sans parvenir à dégager une majorité satisfaisante.</p>
           </div>
         </div>
       </div>
